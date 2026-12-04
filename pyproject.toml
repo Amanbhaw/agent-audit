@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-audit"
+version = "0.1.0"
+description = "Tamper-evident RFC 6962 transparency-log audit for AI agents (zero-dependency)."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "AGPL-3.0-or-later" }
+authors = [{ name = "Aman Bhawsar" }]
+keywords = ["ai", "audit", "tamper-evident", "merkle", "rfc6962",
+            "transparency-log", "ed25519", "compliance", "eu-ai-act"]
+classifiers = [
+    "License :: OSI Approved :: GNU Affero General Public License v3 or later (AGPLv3+)",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security :: Cryptography",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Amanbhaw/agent-audit"
+Source = "https://github.com/Amanbhaw/agent-audit"
+
+[tool.setuptools]
+py-modules = ["agent_audit"]
+
+[tool.setuptools.package-dir]
+"" = "python"

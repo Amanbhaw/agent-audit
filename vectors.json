@@ -1,0 +1,80 @@
+{
+  "events": [
+    [
+      "gpt-4o",
+      "Approve loan #901?",
+      "reviewing",
+      1700000000,
+      "s0"
+    ],
+    [
+      "gpt-4o",
+      "credit_score_api(user=901)",
+      "745",
+      1700000001,
+      "s1"
+    ],
+    [
+      "claude-opus-4-8",
+      "risk_check(amount=15000)",
+      "low risk",
+      1700000002,
+      "s2"
+    ],
+    [
+      "claude-opus-4-8",
+      "final decision",
+      "APPROVED $15,000",
+      1700000003,
+      "s3"
+    ]
+  ],
+  "chain": [
+    {
+      "spec": "agent-audit/1",
+      "seq": 0,
+      "prev_hash": "",
+      "model_commit": "39744abda96cbaf2d06f0557979f15cb8614f79e0eaeed80922563921f6860e9",
+      "input_commit": "6143feb5bc5e4798ea6ca711829d4292d586d636a13ea9a794f255ccf5f85785",
+      "output_commit": "cdc8034a80459cde25d4325296615fb656694546132417935b084186e0b3ccbc",
+      "timestamp": 1700000000,
+      "hash": "57543ca2bd74d7273e88236fce410906c03e15ba527c2703a6ecdbc98b182bcb"
+    },
+    {
+      "spec": "agent-audit/1",
+      "seq": 1,
+      "prev_hash": "57543ca2bd74d7273e88236fce410906c03e15ba527c2703a6ecdbc98b182bcb",
+      "model_commit": "7dc99031664cc0fd4ad9f3c25c73c41365723eeceda1e2ce09f0c24aed525b74",
+      "input_commit": "b5676463f8293c83747b20cf772e51f56dcc592ec343f7842e43c618941fd792",
+      "output_commit": "6a2c73be2f757ad3c22b81098da7d110202e706ff00310ca8840b1cdfb9b4b71",
+      "timestamp": 1700000001,
+      "hash": "929946338250ff0a402966da18ca7b88d0cb4fa98a86ff62b18de3e3d8496f18"
+    },
+    {
+      "spec": "agent-audit/1",
+      "seq": 2,
+      "prev_hash": "929946338250ff0a402966da18ca7b88d0cb4fa98a86ff62b18de3e3d8496f18",
+      "model_commit": "995ace235cd3ae65c461e6d874d9e0fc247908309d856fe0238e6ca198027fa5",
+      "input_commit": "bd93cb33540bfa531712210591bb1fd9ba7857fd45bb7de4b1e4cebc08b6fead",
+      "output_commit": "d25a5a61cb37615f9e458ab70f6ad3c8a063c7c0f8e5b3b1f15b1d829f5cf5b3",
+      "timestamp": 1700000002,
+      "hash": "25bc1c0d38a76c49d537ddbe7dffc71d0eb5015c339b5a475ff4286f7189aef5"
+    },
+    {
+      "spec": "agent-audit/1",
+      "seq": 3,
+      "prev_hash": "25bc1c0d38a76c49d537ddbe7dffc71d0eb5015c339b5a475ff4286f7189aef5",
+      "model_commit": "538677c694e195e6f3a3185916ec046dfbe7b143b22ee0757cae08cbc76c5ca0",
+      "input_commit": "3fb485e6815e58f1365ea6107b248d03c8dccfdb502ee8e323be775eff1c15a7",
+      "output_commit": "bb75dacaaec93c6d66ae1eb7e775528ece0c42c6a9f65e340555c60373d3e8df",
+      "timestamp": 1700000003,
+      "hash": "56750fd9a8e9faeef69feac9c44140a96e8ae66dbda2061ff20e2143d6de295f"
+    }
+  ],
+  "root": "ce45d00bbd19ce909027d37355309d9ffc861412fbfe7e310012cfd97e1ee0b6",
+  "proof_index": 3,
+  "proof": [
+    "920952ecf01dd4ddb65241fbd6ce28205b467afba6bd1aa75ce30b22be395bc0",
+    "b977357895c92034bce8c134b5473345aa2c319ac29907832713a509a81a22b7"
+  ]
+}

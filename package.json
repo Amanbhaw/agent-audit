@@ -1,0 +1,17 @@
+{
+  "name": "agent-audit",
+  "version": "0.1.0",
+  "description": "Tamper-evident RFC 6962 transparency-log audit for AI agents (zero-dependency).",
+  "main": "js/agent_audit.js",
+  "types": "js/agent_audit.d.ts",
+  "files": ["js/agent_audit.js", "js/agent_audit.d.ts", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node js/test_all.js && node js/test_features.js && node js/test_crypto.js"
+  },
+  "keywords": ["ai", "audit", "tamper-evident", "merkle", "rfc6962",
+    "transparency-log", "ed25519", "compliance", "eu-ai-act"],
+  "author": "Aman Bhawsar",
+  "license": "AGPL-3.0-or-later",
+  "engines": { "node": ">=14" },
+  "repository": { "type": "git", "url": "https://github.com/Amanbhaw/agent-audit" }
+}

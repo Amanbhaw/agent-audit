@@ -1,0 +1,43 @@
+agent-audit — Dual License
+Copyright (c) 2026 Aman Bhawsar. All rights reserved.
+
+This software is available under TWO licenses. You may choose the one that
+fits your use.
+
+------------------------------------------------------------------------
+1. OPEN-SOURCE LICENSE — GNU Affero General Public License v3.0 (AGPL-3.0)
+------------------------------------------------------------------------
+You may use, study, modify and redistribute this software for free under the
+terms of the GNU Affero General Public License, version 3, as published by the
+Free Software Foundation.
+
+The full text of the AGPL-3.0 is included in the file LICENSE-AGPL-3.0.txt in
+this repository, and is also available at:
+    https://www.gnu.org/licenses/agpl-3.0.txt
+
+In short, under the AGPL-3.0 you MUST:
+  - keep this copyright and license notice,
+  - make the complete corresponding source code of your version available to
+    anyone who uses it, INCLUDING users who interact with it only over a
+    network (for example, as part of a hosted or SaaS product), and
+  - license your derivative work under the AGPL-3.0 as well.
+
+This software is distributed in the hope that it will be useful, but WITHOUT
+ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS
+FOR A PARTICULAR PURPOSE. See the AGPL-3.0 for details.
+
+------------------------------------------------------------------------
+2. COMMERCIAL LICENSE
+------------------------------------------------------------------------
+If you do NOT want to comply with the AGPL-3.0 — for example, you want to
+embed this audit log in a closed-source or proprietary product, offer it as a
+hosted/SaaS compliance service, or ship it to clients without releasing your
+own source code — you need a commercial license.
+
+A commercial license removes the AGPL copyleft obligations and can include
+support, a maintained SOC2 / EU-AI-Act compliance export, and signed release
+builds.
+
+To obtain a commercial license, contact the author:
+    GitHub : https://github.com/Amanbhaw
+    Fiverr : https://fiverr.com/amanbhawsar198
